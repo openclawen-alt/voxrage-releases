@@ -1,0 +1,14 @@
+{
+  "build": 146,
+  "native": 2,
+  "zip": "voxrage-web-146.zip",
+  "sha256": "a06433ae8326293ae2b5d519bc374f6d7cd6c16726f24e1ca08c443105934b25",
+  "size": 1150923,
+  "commit": "057c7f6c72a203ebf71caef025269296a4a93d1a",
+  "apk": "https://github.com/openclawen-alt/voxrage-releases/releases/download/apk-latest/app-debug.apk",
+  "urls": [
+    "https://cdn.jsdelivr.net/gh/openclawen-alt/voxrage-releases@057c7f6c72a203ebf71caef025269296a4a93d1a/voxrage-web-146.zip",
+    "https://raw.githubusercontent.com/openclawen-alt/voxrage-releases/057c7f6c72a203ebf71caef025269296a4a93d1a/voxrage-web-146.zip",
+    "https://raw.githubusercontent.com/openclawen-alt/voxrage-releases/bundle/voxrage-web-146.zip"
+  ]
+}
